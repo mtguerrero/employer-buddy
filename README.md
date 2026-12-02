@@ -51,6 +51,13 @@ uv run uvicorn employer_buddy.main:app --reload
 uv run employer-buddy-worker
 ```
 
+Para probar desde WhatsApp, abre un túnel (`cloudflared tunnel --url http://localhost:8000`),
+pon su dirección en `PUBLIC_BASE_URL` y revisa que todo esté conectado (no muestra claves):
+
+```bash
+uv run python scripts/revisar_whatsapp.py --enviar
+```
+
 Pruebas y estilo:
 
 ```bash
